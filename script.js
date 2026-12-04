@@ -3,9 +3,8 @@ function firstWord(s) {
 		return "";
 	}
 
-	const s1 = s.indexOf(" ");
-	const s2 = s1 === -1 ? s : s.substring(0,s1);
-	return s2;
+	const res = s.match(/\S+/)[0];
+	return res;
 }
 
 // Do not change the code below
