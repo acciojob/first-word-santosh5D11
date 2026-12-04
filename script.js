@@ -2,9 +2,10 @@ function firstWord(s) {
 	if(s === ""){
 		return "";
 	}
-	
-	const result = s.split(" ")[0];
-	return result;
+
+	const s1 = s.indexOf(" ");
+	const s2 = s1 === -1 ? s : s.substring(0,s1);
+	return s2;
 }
 
 // Do not change the code below
