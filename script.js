@@ -1,5 +1,6 @@
 function firstWord(s) {
-  // your code here
+	const result = s.split(" ")[0];
+	return result;
 }
 
 // Do not change the code below
